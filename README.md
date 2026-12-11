@@ -17,7 +17,7 @@ your files never leave it, nothing is uploaded, and every tool works offline.
 ## Install
 
 PDFsumo is not released yet. It is coming to the Snap Store, Flathub and the Microsoft Store
-(Windows 10 and 11). This page will say when each one is ready.
+(Windows 10 and 11), and as an AppImage. This page will say when each one is ready.
 
 On Linux, once it is in the Snap Store, it will install on any distribution with
 [snap](https://snapcraft.io/docs/installing-snapd) with:
@@ -27,6 +27,20 @@ sudo snap install pdfsumo
 ```
 
 Then start it from the applications menu, or run `pdfsumo`.
+
+### AppImage
+
+For a distribution without snap, download `pdfsumo-<version>-x86_64.AppImage` from the
+[latest release](https://github.com/keshavbhatt/pdfsumo-packaging/releases/latest) once there is
+one, then:
+
+```sh
+chmod +x pdfsumo-*-x86_64.AppImage
+./pdfsumo-*-x86_64.AppImage
+```
+
+It needs nothing installed and runs on distributions from 2022 on (x86_64). It does not update
+itself: download the new file when a release appears.
 
 ## Features
 
