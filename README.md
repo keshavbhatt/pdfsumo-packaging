@@ -12,7 +12,11 @@ your files never leave it, nothing is uploaded, and every tool works offline.
   <img src="screenshots/badges/microsoft-store.png" alt="Microsoft Store: coming" height="56">
 </p>
 
-![Every PDF tool in one app, from merge and split to OCR, sign and redact. Your files stay on your computer.](screenshots/store/01-home.png)
+<!-- screenshots:lead:begin -->
+![Every PDF tool in one app](screenshots/store/01-home.png)
+
+<p align="center">Every PDF tool in one app, from merge and split to OCR, sign and redact. Your files stay on your computer.</p>
+<!-- screenshots:lead:end -->
 
 ## Install
 
@@ -70,13 +74,17 @@ itself: download the new file when a release appears.
 - **Many files at once:** drop files anywhere in the window to start, run any recent task again,
   join tools into chains, and watch a folder so new files are done as they arrive.
 
+<!-- screenshots:begin -->
 | | |
 |---|---|
-| ![Edit PDFs: change the text, add pictures, shapes, highlights, comments and sticky notes.](screenshots/store/03-edit.png) | ![Compress many PDFs at once and see about how much smaller each level will make them.](screenshots/store/02-compress.png) |
-| ![Rearrange, rotate, delete and duplicate pages, or bring in pages from another PDF.](screenshots/store/04-organise.png) | ![Sign with a drawn, typed or photographed signature, and add the date under it.](screenshots/store/06-sign.png) |
-| ![Compare two versions of a PDF and see every change, word by word, side by side.](screenshots/store/05-compare.png) | ![Read PDFs, find any word in them, and send them to any tool in one click.](screenshots/store/07-viewer.png) |
+| ![Edit PDFs and mark them up](screenshots/store/03-edit.png)<br>Edit PDFs: change the text, add pictures, shapes, highlights, comments and sticky notes. | ![Compress PDFs, many at once](screenshots/store/02-compress.png)<br>Compress many PDFs at once and see about how much smaller each level will make them. |
+| ![Rearrange PDF pages](screenshots/store/04-organise.png)<br>Rearrange, rotate, delete and duplicate pages, or bring in pages from another PDF. | ![Sign PDFs with your own signature](screenshots/store/06-sign.png)<br>Sign with a drawn, typed or photographed signature, and add the date under it. |
+| ![Compare two PDFs](screenshots/store/05-compare.png)<br>Compare two versions of a PDF and see every change, word by word, side by side. | ![Read PDFs and find any word](screenshots/store/07-viewer.png)<br>Read PDFs, find any word in them, and send them to any tool in one click. |
+<!-- screenshots:end -->
 
-![The keyboard shortcuts, one press of F1 away](screenshots/store/08-shortcuts.png)
+![The keyboard shortcuts of PDFsumo](screenshots/store/08-shortcuts.png)
+
+<p align="center">Every keyboard shortcut, one press of F1 away, searchable by word or by key.</p>
 
 ## Command line
 
