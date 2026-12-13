@@ -1,15 +1,15 @@
 <p align="center"><img src="screenshots/banner.png" alt="PDFsumo, every PDF tool, offline"></p>
 
-# PDFsumo: offline PDF tools to merge, split, compress, OCR and sign, for Linux and Windows
+# PDFsumo: offline PDF tools to merge, split, compress, OCR and sign PDFs on Linux
 
-PDFsumo is a PDF toolbox for the desktop: merge, split, compress, convert, OCR, sign, protect,
-redact and more, on one file or hundreds at once. Every file is processed on your own computer:
-your files never leave it, nothing is uploaded, and every tool works offline.
+PDFsumo is a PDF toolbox for the desktop: 41 tools to merge, split, compress, convert, OCR, sign,
+protect, redact and more, on one file or hundreds at once. Every file is processed on your own
+computer: your files never leave it, nothing is uploaded, and every tool works offline. It is
+free to download and use, with every tool.
 
 <p align="center">
-  <img src="screenshots/badges/snap-store.png" alt="Snap Store: coming" height="56">
-  <img src="screenshots/badges/flathub.png" alt="Flathub: coming" height="56">
-  <img src="screenshots/badges/microsoft-store.png" alt="Microsoft Store: coming" height="56">
+  <a href="https://snapcraft.io/pdfsumo"><img src="screenshots/badges/snap-store.png" alt="Get it from the Snap Store" height="56"></a>
+  <a href="https://github.com/keshavbhatt/pdfsumo-packaging/releases/latest"><img src="screenshots/badges/appimage.png" alt="Download as an AppImage" height="56"></a>
 </p>
 
 <!-- screenshots:lead:begin -->
@@ -20,23 +20,21 @@ your files never leave it, nothing is uploaded, and every tool works offline.
 
 ## Install
 
-PDFsumo is not released yet. It is coming to the Snap Store, Flathub and the Microsoft Store
-(Windows 10 and 11), and as an AppImage. This page will say when each one is ready.
+### Snap Store
 
-On Linux, once it is in the Snap Store, it will install on any distribution with
-[snap](https://snapcraft.io/docs/installing-snapd) with:
+PDFsumo is in the [Snap Store](https://snapcraft.io/pdfsumo), so it installs on Ubuntu and on any
+distribution with [snap](https://snapcraft.io/docs/installing-snapd):
 
 ```sh
 sudo snap install pdfsumo
 ```
 
-Then start it from the applications menu, or run `pdfsumo`.
+Then start it from the applications menu, or run `pdfsumo`. The snap updates by itself.
 
 ### AppImage
 
 For a distribution without snap, download `pdfsumo-<version>-x86_64.AppImage` from the
-[latest release](https://github.com/keshavbhatt/pdfsumo-packaging/releases/latest) once there is
-one, then:
+[latest release](https://github.com/keshavbhatt/pdfsumo-packaging/releases/latest), then:
 
 ```sh
 chmod +x pdfsumo-*-x86_64.AppImage
@@ -106,7 +104,7 @@ and `--chain` or `--chain-file` runs several tools one after the other. The
 
 Your files never leave your computer. PDFsumo reads them where they are and writes new files
 where you choose. No file, file name, page or text is sent anywhere, nothing is uploaded, and
-every tool works offline. Settings, Privacy lists the few things that do go online and when,
+every tool works offline. In Settings, Privacy lists the few things that do go online and when,
 such as downloading another OCR language when you click Download.
 
 ## Help and bugs
@@ -115,7 +113,7 @@ such as downloading another OCR language when you click Download.
   settings and the command line.
 - [Changes](CHANGELOG.md)
 - Found a bug or miss something? [Open an issue](https://github.com/keshavbhatt/pdfsumo-packaging/issues).
-  Report a bug in the app's menu opens one for you.
+  Report a problem, in the app's menu, opens one for you.
 
 ## Licence
 
