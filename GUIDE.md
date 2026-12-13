@@ -54,7 +54,7 @@ cannot keep the signature valid, while the original keeps it.
   match case. The parts go in a new folder named after the file unless you turn that off.
 - **Organise** shows every page. Drag them into order, turn, delete, duplicate or reverse them,
   insert pages from another PDF or a blank page, and look at a page large with Space. Every
-  step can be undone, and what changed is listed beside the pages, where you save.
+  step can be undone, and what changed is listed under the pages, where you save.
 - **Extract pages** and **Delete pages**: pick pages on a grid or type them. Extract makes one
   PDF with the pages, or one PDF per page. Bookmarks and form fields of the pages kept stay
   with them.

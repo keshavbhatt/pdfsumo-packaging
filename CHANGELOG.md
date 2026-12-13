@@ -4,17 +4,18 @@ All notable changes to PDFsumo are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the version numbers follow
 [Semantic Versioning](https://semver.org/).
 
-## [0.1.0] - unreleased
+## [1.0.0] - 2026-12-13
 
 The first version: PDF tools that work on your computer, without a connection.
 
 ### Added
 
-- **Merge**: join PDFs into one, in the order you choose, with page ranges for each file.
+- **Merge**: join PDFs into one, in the order you choose (drag the files, or move them with
+  Alt+Up and Alt+Down), with page ranges for each file.
 - **Split**: cut a PDF into parts of a few pages each, or at the pages you name.
 - **Organise**: see every page and drag them into order, turn, delete, duplicate or reverse them,
   add pages from another PDF or a blank page, look at a page large with Space, and undo any step.
-  What changed is listed beside the pages, where you save.
+  What changed is listed under the pages, where you save.
 - **Compress**: make PDFs smaller, from lossless to strong, or under a size you set.
 - **Rotate**: turn pages left, right or upside down, on all pages or the ones you choose.
 - **Images to PDF**: put JPG, PNG and other pictures into one PDF or one each.
@@ -98,3 +99,5 @@ The first version: PDF tools that work on your computer, without a connection.
 - A locked or damaged file says so the same way in every tool, with its password field or a way
   to repair it; Compare says it as soon as the first version is added.
 - Every tool also runs from the command line: `pdfsumo --list-tools`.
+- Light and dark themes, or the same as the desktop, and a size of text and controls from 100 to
+  150 percent, in Settings under Appearance.
