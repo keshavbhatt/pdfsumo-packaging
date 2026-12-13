@@ -4,6 +4,29 @@ All notable changes to PDFsumo are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the version numbers follow
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2026-12-13
+
+A tidier look in every tool, and a fix for bookmarks.
+
+### Fixed
+
+- **Bookmarks**: a bookmark that points to no page no longer stops the file from saving.
+- **Redact**, **PDF/A** and **PDF to PowerPoint** no longer risk closing the app while they
+  save.
+- **Menus** open right under their button, the main menu included.
+- **Every tool**: the title, the file's name and its details stand on one line, and the side
+  panels fit a small window without cutting anything.
+- **Page views** (Watermark, Page numbers, Header and footer, Redact, Sign, Crop): the page
+  sits in the middle above the page bar, and one page bar looks the same everywhere.
+- **Edit PDF**: the tabs and tools run across the top, and "Open another..." folds to its icon
+  in a narrow window.
+- **Organise**: the reason a button is grey fits on one line; in a small window the size slider
+  gives way to its two buttons.
+- **Page grids** fill their card, and Rotate and Remove blank pages wait while they read.
+- **Inspect** shows every share of the file's size and wraps long font names.
+- **Home**: a badge sits after the tool's name, and no description is cut.
+- Notes in the panels carry their info mark throughout.
+
 ## [1.0.0] - 2026-12-13
 
 The first version: PDF tools that work on your computer, without a connection.
