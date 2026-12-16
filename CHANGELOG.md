@@ -6,11 +6,22 @@ All notable changes to PDFsumo are listed here. The format follows
 
 ## [1.0.1] - 2026-12-13
 
-A tidier look in every tool, and a fix for bookmarks.
+A tidier look in every tool, easier Chains, and a fix for bookmarks.
+
+### Changed
+
+- **Empty pages**: every tool opens on one empty page shaped like the list it becomes, with
+  its buttons where they stay and your recent files under it.
+- **Use these files in another tool** asks in a sheet over the results, with a search.
+  Cancel keeps you on the results.
+- **Chains**: Add a step opens a sheet with a search that fits a small window, every action
+  has its own button, and Run says why it waits.
 
 ### Fixed
 
 - **Bookmarks**: a bookmark that points to no page no longer stops the file from saving.
+- **Chains**: New chain keeps the chain it makes, and a run starts once its files are read.
+- Taking a damaged or locked file out of a one-file tool no longer leaves its card behind.
 - **Redact**, **PDF/A** and **PDF to PowerPoint** no longer risk closing the app while they
   save.
 - **Menus** open right under their button, the main menu included.
