@@ -4,6 +4,15 @@ All notable changes to PDFsumo are listed here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the version numbers follow
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.2] - 2026-12-25
+
+PDFsumo now works with pictures the same way on every Linux system.
+
+### Changed
+
+- **JPEG pictures**: PDFsumo reads and saves them with its own copy of the library it uses,
+  instead of the one the system happens to have.
+
 ## [1.0.1] - 2026-12-13
 
 A tidier look in every tool, easier Chains, and a fix for bookmarks.
